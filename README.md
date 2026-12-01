@@ -61,3 +61,7 @@ doctor 显示 Bot 的 @用户名和显示名，并检查 webhook、群聊隐私�
 在 Node 24.9.0 和 Node 25.x 上分别运行 `npm test` 和 `npm run typecheck`。测试使用假 Bot API 和回环代理。网关一致性套件默认从相邻的 `../gateway/packages/conformance/src/index.ts` 加载，也可以用 `PA_CONFORMANCE_SUITE` 指定入口文件。单独检出本包时，缺少套件会显示跳过原因，其他测试照常运行。
 
 已在远端使用实际的 DSH 0.2.2-rc.5 验证插件安装及加载（假通道网关），并和通道网关的开发版联调过配对与回复（假 Telegram、假模型），覆盖 Node 24.9.0 和 25.8.1。详见 [交付报告](docs/delivery-report.md)。真实 Telegram 客户端的富消息外观、群权限和实际网络链路待验证。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
